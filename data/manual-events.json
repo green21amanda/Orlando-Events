@@ -802,5 +802,254 @@
     "image": null,
     "source": "helena",
     "ongoing": true
+  },
+  {
+    "id": "cb8d38bfd95a",
+    "title": "Asian Lantern Festival: Into the Wild",
+    "start": "2026-11-13",
+    "end": "2027-01-17",
+    "location": "Central Florida Zoo & Botanical Gardens, 3755 W. Seminole Blvd, Sanford",
+    "description": "Illuminated lantern displays, normally 6-10 PM on select nights.\n\nAs of November 30 the festival and zoo are temporarily closed due to flooding. The zoo says the festival will resume in December and that it will be extended, with no exact reopening date yet. Check before you go.",
+    "price": null,
+    "categories": [
+      "arts-culture",
+      "family-kids"
+    ],
+    "url": "https://www.centralfloridazoo.org/lanterns/",
+    "image": null,
+    "source": "orlando-holidays",
+    "ongoing": true,
+    "schedule": "Temporarily closed for flooding. Select nights"
+  },
+  {
+    "id": "bad2f565e7f6",
+    "title": "Frontyard Holiday Festival",
+    "start": "2026-11-27",
+    "end": "2026-12-31",
+    "location": "Dr. Phillips Center, Downtown Orlando",
+    "description": "A free holiday wonderland with festive food and drinks, storytimes with Santa, and live entertainment.",
+    "price": "Free",
+    "categories": [
+      "community",
+      "family-kids"
+    ],
+    "url": "https://www.drphillipscenter.org/events/frontyard-holiday-festival/",
+    "image": null,
+    "source": "orlando-holidays",
+    "ongoing": true
+  },
+  {
+    "id": "199d1c641c70",
+    "title": "Now Snowing in Celebration",
+    "start": "2026-11-28",
+    "end": "2026-12-31",
+    "location": "Celebration Town Center",
+    "description": "Snowfalls, ice skating, carriage rides and photos with Santa. Check current snowfall times and ticket prices before you go.",
+    "price": null,
+    "categories": [
+      "community",
+      "family-kids"
+    ],
+    "url": "https://www.instagram.com/theorlandoreal/",
+    "image": null,
+    "source": "orlando-holidays",
+    "ongoing": true
+  },
+  {
+    "id": "72f2e4cc59e0",
+    "title": "Oh, What Fun! Holiday Festival",
+    "start": "2026-12-04",
+    "end": "2026-12-20",
+    "location": "Lake Nona Town Center",
+    "description": "Fridays to Sundays: snowfalls, a holiday market and themed menus. Hanukkah celebrations December 6 and a parade December 12.",
+    "price": null,
+    "categories": [
+      "market",
+      "community"
+    ],
+    "url": "https://www.instagram.com/theorlandoreal/",
+    "image": null,
+    "source": "orlando-holidays",
+    "ongoing": true,
+    "schedule": "Fri–Sun"
+  },
+  {
+    "id": "c2f6696f21df",
+    "title": "Holiday Nights Celebration",
+    "start": "2026-11-30",
+    "end": "2026-12-25",
+    "location": "Promenade at Sunset Walk, Kissimmee",
+    "description": "Free snowfalls, tree lightings and live entertainment, plus optional paid experiences like a train ride and s'mores by the fire.",
+    "price": null,
+    "categories": [
+      "community",
+      "family-kids"
+    ],
+    "url": "https://sunsetwalk.com/events/holinights-celebration",
+    "image": null,
+    "source": "orlando-holidays",
+    "ongoing": true,
+    "schedule": "Select nights"
+  },
+  {
+    "id": "fa6e0a6218b6",
+    "title": "Dazzling Nights",
+    "start": "2026-11-20",
+    "end": "2027-01-03",
+    "location": "Harry P. Leu Gardens, 1920 N. Forest Ave, Orlando",
+    "description": "A mile-long path of animated light displays, play areas and live entertainment. Tickets must be bought online in advance.",
+    "price": "From $35",
+    "categories": [
+      "arts-culture",
+      "family-kids"
+    ],
+    "url": "https://www.dazzlingorlando.com",
+    "image": null,
+    "source": "orlando-holidays",
+    "ongoing": true,
+    "schedule": "Select dates"
+  },
+  {
+    "id": "c4790e287fdc",
+    "title": "Winter on the Avenue",
+    "start": "2026-12-04T17:00:00-05:00",
+    "end": "2026-12-04T21:00:00-05:00",
+    "location": "Park Avenue & Central Park, Winter Park",
+    "description": "A holiday street party with tree lighting, carolers, a menorah lighting, s'mores, snow slides and Santa.",
+    "price": null,
+    "categories": [
+      "community",
+      "family-kids"
+    ],
+    "url": "https://www.winterpark.org",
+    "image": null,
+    "source": "orlando-holidays"
+  },
+  {
+    "id": "364568f2197d",
+    "title": "Winter Park Christmas Parade",
+    "start": "2026-12-05T09:00:00-05:00",
+    "end": "2026-12-05T10:30:00-05:00",
+    "location": "Park Avenue, Winter Park",
+    "description": "The annual holiday parade down Park Avenue.",
+    "price": null,
+    "categories": [
+      "community",
+      "family-kids"
+    ],
+    "url": "https://www.winterpark.org",
+    "image": null,
+    "source": "orlando-holidays"
+  },
+  {
+    "id": "a5575418b647",
+    "title": "Hanukkah Celebration at Oh, What Fun!",
+    "start": "2026-12-06",
+    "end": null,
+    "location": "Lake Nona Town Center",
+    "description": "Time not listed.",
+    "price": null,
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.instagram.com/theorlandoreal/",
+    "image": null,
+    "source": "orlando-holidays"
+  },
+  {
+    "id": "5fb7805578e2",
+    "title": "Oh, What Fun! Holiday Parade",
+    "start": "2026-12-12",
+    "end": null,
+    "location": "Lake Nona Town Center",
+    "description": "Time not listed.",
+    "price": null,
+    "categories": [
+      "community",
+      "family-kids"
+    ],
+    "url": "https://www.instagram.com/theorlandoreal/",
+    "image": null,
+    "source": "orlando-holidays"
+  },
+  {
+    "id": "a70745fb113e",
+    "title": "Sketchbook Club: Tropical Holidays",
+    "start": "2026-12-09T18:00:00-05:00",
+    "end": "2026-12-09T20:00:00-05:00",
+    "location": "The Neighbors Retail & Cocktail",
+    "description": "Orlando's Sketchbook Club with The Neighbors.",
+    "price": null,
+    "categories": [
+      "arts-culture",
+      "community"
+    ],
+    "url": "https://www.instagram.com/sketchbookcluborlando/",
+    "image": null,
+    "source": "sketchbook-club"
+  },
+  {
+    "id": "61a77351c7ce",
+    "title": "Pottery Wheel Class",
+    "start": "2026-12-02T18:00:00-05:00",
+    "end": "2026-12-02T20:00:00-05:00",
+    "location": "Wheel House",
+    "description": "A beginner-friendly, two-hour class on the fundamentals of wheel throwing.",
+    "price": null,
+    "categories": [
+      "workshop-class",
+      "arts-culture"
+    ],
+    "url": "https://www.instagram.com/craftcluborlando/",
+    "image": null,
+    "source": "craft-club-orlando"
+  },
+  {
+    "id": "af7fa2ae9dd8",
+    "title": "Cookie Sprinkle Embroidery",
+    "start": "2026-12-10T18:30:00-05:00",
+    "end": null,
+    "location": "Serendipity Labs Orlando",
+    "description": "Use tweezers and colorful sprinkles to \"stitch\" holiday patterns onto frosted cookies, with Chica Cakes.",
+    "price": null,
+    "categories": [
+      "workshop-class",
+      "arts-culture"
+    ],
+    "url": "https://www.instagram.com/craftcluborlando/",
+    "image": null,
+    "source": "craft-club-orlando"
+  },
+  {
+    "id": "f3ffaa4cbd61",
+    "title": "Pottery Wheel Class",
+    "start": "2026-12-16T18:00:00-05:00",
+    "end": "2026-12-16T20:00:00-05:00",
+    "location": "Wheel House",
+    "description": "A beginner-friendly, two-hour class where you customize two vessels.",
+    "price": null,
+    "categories": [
+      "workshop-class",
+      "arts-culture"
+    ],
+    "url": "https://www.instagram.com/craftcluborlando/",
+    "image": null,
+    "source": "craft-club-orlando"
+  },
+  {
+    "id": "08c4ea2794f5",
+    "title": "Mini Mirror Rug Tufting",
+    "start": "2026-12-21T18:00:00-05:00",
+    "end": null,
+    "location": "Rugged Perspective",
+    "description": "Part of Rugged Perspective's 12 Days of Workshops. Limited availability: online RSVP/ticket required, with a limited waitlist.",
+    "price": "Free with a new, unwrapped toy donation",
+    "categories": [
+      "workshop-class",
+      "arts-culture"
+    ],
+    "url": "https://www.instagram.com/craftcluborlando/",
+    "image": null,
+    "source": "craft-club-orlando"
   }
 ]

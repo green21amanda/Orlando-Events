@@ -1,5 +1,23 @@
 [
   {
+    "id": "cb8d38bfd95a",
+    "title": "Asian Lantern Festival: Into the Wild",
+    "start": "2026-11-13",
+    "end": "2027-01-17",
+    "location": "Central Florida Zoo & Botanical Gardens, 3755 W. Seminole Blvd, Sanford",
+    "description": "Illuminated lantern displays, normally 6-10 PM on select nights.\n\nAs of November 30 the festival and zoo are temporarily closed due to flooding. The zoo says the festival will resume in December and that it will be extended, with no exact reopening date yet. Check before you go.",
+    "price": null,
+    "categories": [
+      "arts-culture",
+      "family-kids"
+    ],
+    "url": "https://www.centralfloridazoo.org/lanterns/",
+    "image": null,
+    "source": "orlando-holidays",
+    "ongoing": true,
+    "schedule": "Temporarily closed for flooding. Select nights"
+  },
+  {
     "id": "4c7116714802",
     "title": "Helena Snow Angels Christmas Pop-Up Bar",
     "start": "2026-11-14",
@@ -16,143 +34,74 @@
     "ongoing": true
   },
   {
-    "id": "a905b2053305",
-    "title": "CD Swap with @say.mp4file",
-    "start": "2026-11-24",
-    "end": null,
-    "location": "Rugged Perspective",
-    "description": "Time not listed. From Rugged Perspective's November calendar. Want to book a date not listed? Email tufting@ruggedperspective.com or DM them.",
+    "id": "fa6e0a6218b6",
+    "title": "Dazzling Nights",
+    "start": "2026-11-20",
+    "end": "2027-01-03",
+    "location": "Harry P. Leu Gardens, 1920 N. Forest Ave, Orlando",
+    "description": "A mile-long path of animated light displays, play areas and live entertainment. Tickets must be bought online in advance.",
+    "price": "From $35",
+    "categories": [
+      "arts-culture",
+      "family-kids"
+    ],
+    "url": "https://www.dazzlingorlando.com",
+    "image": null,
+    "source": "orlando-holidays",
+    "ongoing": true,
+    "schedule": "Select dates"
+  },
+  {
+    "id": "bad2f565e7f6",
+    "title": "Frontyard Holiday Festival",
+    "start": "2026-11-27",
+    "end": "2026-12-31",
+    "location": "Dr. Phillips Center, Downtown Orlando",
+    "description": "A free holiday wonderland with festive food and drinks, storytimes with Santa, and live entertainment.",
+    "price": "Free",
+    "categories": [
+      "community",
+      "family-kids"
+    ],
+    "url": "https://www.drphillipscenter.org/events/frontyard-holiday-festival/",
+    "image": null,
+    "source": "orlando-holidays",
+    "ongoing": true
+  },
+  {
+    "id": "199d1c641c70",
+    "title": "Now Snowing in Celebration",
+    "start": "2026-11-28",
+    "end": "2026-12-31",
+    "location": "Celebration Town Center",
+    "description": "Snowfalls, ice skating, carriage rides and photos with Santa. Check current snowfall times and ticket prices before you go.",
     "price": null,
     "categories": [
       "community",
-      "music"
+      "family-kids"
     ],
-    "url": "https://www.instagram.com/ruggedperspective_orl/",
+    "url": "https://www.instagram.com/theorlandoreal/",
     "image": null,
-    "source": "rugged-perspective"
+    "source": "orlando-holidays",
+    "ongoing": true
   },
   {
-    "id": "e6d84c1a2304",
-    "title": "Full Moon Yoga in Backyard",
-    "start": "2026-11-24T23:00:00.000Z",
-    "end": "2026-11-25T03:00:00.000Z",
-    "location": "Orlando",
-    "description": "We will Celebrate the full moon on October 22nd. Bring water, mat and towel. Arrive early and shop! Always a special for Yogis on Full Moon night! Any Purchase in the Shop, and Maddie will discount next month's Yoga!   $15pp For more info Follow @maddieplocklear",
+    "id": "c2f6696f21df",
+    "title": "Holiday Nights Celebration",
+    "start": "2026-11-30",
+    "end": "2026-12-25",
+    "location": "Promenade at Sunset Walk, Kissimmee",
+    "description": "Free snowfalls, tree lightings and live entertainment, plus optional paid experiences like a train ride and s'mores by the fire.",
     "price": null,
     "categories": [
-      "wellness"
+      "community",
+      "family-kids"
     ],
-    "url": "https://www.houseonlang.com/event-details/full-moon-yoga-in-backyard-1-31",
-    "image": "https://static.wixstatic.com/media/51f7d5_0f217935830b4f5cb8352d03f7ad66fd~mv2.jpg",
-    "source": "house-on-lang"
-  },
-  {
-    "id": "502a9ec316bc",
-    "title": "Those Guys Cafe Pop-Up @bainbridgewinterpark",
-    "start": "2026-11-25",
-    "end": null,
-    "location": "@bainbridgewinterpark (see Instagram for exact address)",
-    "description": "Time not listed -- check Those Guys Cafe's Instagram for exact hours and any last-minute changes.",
-    "price": null,
-    "categories": [
-      "food-drink"
-    ],
-    "url": "https://instagram.com/bainbridgewinterpark",
+    "url": "https://sunsetwalk.com/events/holinights-celebration",
     "image": null,
-    "source": "those-guys-cafe"
-  },
-  {
-    "id": "98c613a972b0",
-    "title": "After Hours: Reversible Tote Bag",
-    "start": "2026-11-26",
-    "end": null,
-    "location": "Uptown Stitch Design Studio",
-    "description": "Create a reversible bag with interchangeable handles. Adults 18 and up. Please confirm date and time on the booking page: it shows Nov 26 (Thanksgiving) as the next date, but the class text still says Nov 19, 6-8 PM.",
-    "price": null,
-    "categories": [
-      "workshop-class",
-      "arts-culture"
-    ],
-    "url": "https://uptownstitchoakland.com/sewing-classes/",
-    "image": null,
-    "source": "uptown-stitch"
-  },
-  {
-    "id": "7c21a16d9c1e",
-    "title": "Those Guys Cafe Pop-Up @collectivecornerflorida",
-    "start": "2026-11-28",
-    "end": null,
-    "location": "@collectivecornerflorida (see Instagram for exact address)",
-    "description": "Time not listed -- check Those Guys Cafe's Instagram for exact hours and any last-minute changes.",
-    "price": null,
-    "categories": [
-      "food-drink"
-    ],
-    "url": "https://instagram.com/collectivecornerflorida",
-    "image": null,
-    "source": "those-guys-cafe"
-  },
-  {
-    "id": "72bef0d3ad87",
-    "title": "4Roots Farmers Market",
-    "start": "2026-11-28T09:00:00-05:00",
-    "end": "2026-11-28T13:00:00-05:00",
-    "location": "4Roots Farm Campus, 1101 N. John Young Parkway, Parkway Orlando",
-    "description": "Presented by Dr. Phillips Charities All are invited to the 4Roots Farmers Market presented by Dr. Phillips Charities , hosted at the 4Roots Farm Campus every 2nd and 4th Saturday of the month! Bring the whole family (fur family included) to shop farm-fresh produce, handcrafted goods, and support all things locally-made. In addition to the 4Roots Mobile Market (which accepts SNAP & FAB) local vendors and artisans will be on-site offering farm-fresh produce, handcrafted goods, and tasty treats. Whether you’re picking up a fresh-made snack, exploring local goods, or just spending quality time together in a beautiful setting, it’s the perfect way to support our local community.",
-    "price": null,
-    "categories": [
-      "market"
-    ],
-    "url": "https://4rootsfarm.org/event/4roots-farmers-market-20/",
-    "image": "https://4rootsfarm.org/wp-content/uploads/2025/12/Newsletter-Images_Horizontal-Collage-66.png",
-    "source": "4roots-farm"
-  },
-  {
-    "id": "ff8aaf4f6ecf",
-    "title": "Tufting Workshop",
-    "start": "2026-11-28T12:00:00-05:00",
-    "end": null,
-    "location": "Rugged Perspective",
-    "description": "From Rugged Perspective's November calendar. Want to book a date not listed? Email tufting@ruggedperspective.com or DM them.",
-    "price": null,
-    "categories": [
-      "workshop-class",
-      "arts-culture"
-    ],
-    "url": "https://www.instagram.com/ruggedperspective_orl/",
-    "image": null,
-    "source": "rugged-perspective"
-  },
-  {
-    "id": "411b60706e61",
-    "title": "Those Guys Cafe Pop-Up @thehouseonlang",
-    "start": "2026-11-29",
-    "end": null,
-    "location": "@thehouseonlang (see Instagram for exact address)",
-    "description": "Time not listed -- check Those Guys Cafe's Instagram for exact hours and any last-minute changes.",
-    "price": null,
-    "categories": [
-      "food-drink"
-    ],
-    "url": "https://instagram.com/thehouseonlang",
-    "image": null,
-    "source": "those-guys-cafe"
-  },
-  {
-    "id": "52a584009a23",
-    "title": "Tufting Workshop",
-    "start": "2026-11-29T12:00:00-05:00",
-    "end": null,
-    "location": "Rugged Perspective",
-    "description": "From Rugged Perspective's November calendar. Want to book a date not listed? Email tufting@ruggedperspective.com or DM them.",
-    "price": null,
-    "categories": [
-      "workshop-class",
-      "arts-culture"
-    ],
-    "url": "https://www.instagram.com/ruggedperspective_orl/",
-    "image": null,
-    "source": "rugged-perspective"
+    "source": "orlando-holidays",
+    "ongoing": true,
+    "schedule": "Select nights"
   },
   {
     "id": "3df1dc38e192",
@@ -169,6 +118,22 @@
     "url": "https://4rootsfarm.org/event/girlscouts-at-4roots-farm/",
     "image": "https://4rootsfarm.org/wp-content/uploads/2026/09/4Roots-33-scaled-e1789164531736.jpg",
     "source": "4roots-farm"
+  },
+  {
+    "id": "61a77351c7ce",
+    "title": "Pottery Wheel Class",
+    "start": "2026-12-02T18:00:00-05:00",
+    "end": "2026-12-02T20:00:00-05:00",
+    "location": "Wheel House",
+    "description": "A beginner-friendly, two-hour class on the fundamentals of wheel throwing.",
+    "price": null,
+    "categories": [
+      "workshop-class",
+      "arts-culture"
+    ],
+    "url": "https://www.instagram.com/craftcluborlando/",
+    "image": null,
+    "source": "craft-club-orlando"
   },
   {
     "id": "b773f3477251",
@@ -218,6 +183,56 @@
     "source": "house-on-lang"
   },
   {
+    "id": "72f2e4cc59e0",
+    "title": "Oh, What Fun! Holiday Festival",
+    "start": "2026-12-04",
+    "end": "2026-12-20",
+    "location": "Lake Nona Town Center",
+    "description": "Fridays to Sundays: snowfalls, a holiday market and themed menus. Hanukkah celebrations December 6 and a parade December 12.",
+    "price": null,
+    "categories": [
+      "market",
+      "community"
+    ],
+    "url": "https://www.instagram.com/theorlandoreal/",
+    "image": null,
+    "source": "orlando-holidays",
+    "ongoing": true,
+    "schedule": "Fri–Sun"
+  },
+  {
+    "id": "c4790e287fdc",
+    "title": "Winter on the Avenue",
+    "start": "2026-12-04T17:00:00-05:00",
+    "end": "2026-12-04T21:00:00-05:00",
+    "location": "Park Avenue & Central Park, Winter Park",
+    "description": "A holiday street party with tree lighting, carolers, a menorah lighting, s'mores, snow slides and Santa.",
+    "price": null,
+    "categories": [
+      "community",
+      "family-kids"
+    ],
+    "url": "https://www.winterpark.org",
+    "image": null,
+    "source": "orlando-holidays"
+  },
+  {
+    "id": "364568f2197d",
+    "title": "Winter Park Christmas Parade",
+    "start": "2026-12-05T09:00:00-05:00",
+    "end": "2026-12-05T10:30:00-05:00",
+    "location": "Park Avenue, Winter Park",
+    "description": "The annual holiday parade down Park Avenue.",
+    "price": null,
+    "categories": [
+      "community",
+      "family-kids"
+    ],
+    "url": "https://www.winterpark.org",
+    "image": null,
+    "source": "orlando-holidays"
+  },
+  {
     "id": "5b0c2d597304",
     "title": "4Roots Farmers Market",
     "start": "2026-12-05T09:00:00-05:00",
@@ -231,6 +246,21 @@
     "url": "https://4rootsfarm.org/event/4roots-farmers-market-26/",
     "image": "https://4rootsfarm.org/wp-content/uploads/2025/12/Newsletter-Images_Horizontal-Collage-66.png",
     "source": "4roots-farm"
+  },
+  {
+    "id": "a5575418b647",
+    "title": "Hanukkah Celebration at Oh, What Fun!",
+    "start": "2026-12-06",
+    "end": null,
+    "location": "Lake Nona Town Center",
+    "description": "Time not listed.",
+    "price": null,
+    "categories": [
+      "community"
+    ],
+    "url": "https://www.instagram.com/theorlandoreal/",
+    "image": null,
+    "source": "orlando-holidays"
   },
   {
     "id": "d7559182caee",
@@ -312,6 +342,22 @@
     "source": "4roots-farm"
   },
   {
+    "id": "a70745fb113e",
+    "title": "Sketchbook Club: Tropical Holidays",
+    "start": "2026-12-09T18:00:00-05:00",
+    "end": "2026-12-09T20:00:00-05:00",
+    "location": "The Neighbors Retail & Cocktail",
+    "description": "Orlando's Sketchbook Club with The Neighbors.",
+    "price": null,
+    "categories": [
+      "arts-culture",
+      "community"
+    ],
+    "url": "https://www.instagram.com/sketchbookcluborlando/",
+    "image": null,
+    "source": "sketchbook-club"
+  },
+  {
     "id": "0849f3dc5b19",
     "title": "Holiday Ornaments Pottery",
     "start": "2026-12-09T23:00:00.000Z",
@@ -356,6 +402,53 @@
     "url": "https://4rootsfarm.org/event/origin-splendor/",
     "image": "https://4rootsfarm.org/wp-content/uploads/2026/07/4Roots-Origin_Square-Website.png",
     "source": "4roots-farm"
+  },
+  {
+    "id": "af7fa2ae9dd8",
+    "title": "Cookie Sprinkle Embroidery",
+    "start": "2026-12-10T18:30:00-05:00",
+    "end": null,
+    "location": "Serendipity Labs Orlando",
+    "description": "Use tweezers and colorful sprinkles to \"stitch\" holiday patterns onto frosted cookies, with Chica Cakes.",
+    "price": null,
+    "categories": [
+      "workshop-class",
+      "arts-culture"
+    ],
+    "url": "https://www.instagram.com/craftcluborlando/",
+    "image": null,
+    "source": "craft-club-orlando"
+  },
+  {
+    "id": "4441b3137e73",
+    "title": "Vintage Stamp Frames",
+    "start": "2026-12-10T23:00:00.000Z",
+    "end": "2026-12-11T01:00:00.000Z",
+    "location": "1308 Lang Ave",
+    "description": "Join us for a vintage stamp frame workshop.  Pick out your fave vintage stamps from a big collection & create your own work of art/frame. $35 pp all materials included\n\nPlease note- your spot in the class is not reserved until payment has been made.",
+    "price": null,
+    "categories": [
+      "workshop-class"
+    ],
+    "url": "https://www.houseonlang.com/event-details/vintage-stamp-frames-1-10",
+    "image": "https://static.wixstatic.com/media/51f7d5_2498a0d03f7e4bd1bc1e5b6a856a35c1~mv2.jpg",
+    "source": "house-on-lang"
+  },
+  {
+    "id": "5fb7805578e2",
+    "title": "Oh, What Fun! Holiday Parade",
+    "start": "2026-12-12",
+    "end": null,
+    "location": "Lake Nona Town Center",
+    "description": "Time not listed.",
+    "price": null,
+    "categories": [
+      "community",
+      "family-kids"
+    ],
+    "url": "https://www.instagram.com/theorlandoreal/",
+    "image": null,
+    "source": "orlando-holidays"
   },
   {
     "id": "21a64a249abe",
@@ -405,6 +498,37 @@
     "source": "uptown-stitch"
   },
   {
+    "id": "27e2ef36e9a0",
+    "title": "Disney Holiday Cookbook Signing with Pam Brandon",
+    "start": "2026-12-12T15:00:00.000Z",
+    "end": "2026-12-13T17:00:00.000Z",
+    "location": "Orlando",
+    "description": "Join Pam on the Patio and pick up The latest Disney Parks Holiday Cookbook, a great gift for your favorite \"Foodie or DisneyFan\".  Pam will personalize just for you!",
+    "price": null,
+    "categories": [
+      "other"
+    ],
+    "url": "https://www.houseonlang.com/event-details/disney-holiday-cookbook-signing-with-pam-brandon",
+    "image": "https://static.wixstatic.com/media/51f7d5_59d3969fe991481e8b4376caf092df2d~mv2.jpg",
+    "source": "house-on-lang"
+  },
+  {
+    "id": "f3ffaa4cbd61",
+    "title": "Pottery Wheel Class",
+    "start": "2026-12-16T18:00:00-05:00",
+    "end": "2026-12-16T20:00:00-05:00",
+    "location": "Wheel House",
+    "description": "A beginner-friendly, two-hour class where you customize two vessels.",
+    "price": null,
+    "categories": [
+      "workshop-class",
+      "arts-culture"
+    ],
+    "url": "https://www.instagram.com/craftcluborlando/",
+    "image": null,
+    "source": "craft-club-orlando"
+  },
+  {
     "id": "8113bbcb3948",
     "title": "Italian Sandal Making Experience",
     "start": "2026-12-17T20:00:00.000Z",
@@ -448,6 +572,53 @@
     "url": "https://4rootsfarm.org/event/4roots-farmers-market-27/",
     "image": "https://4rootsfarm.org/wp-content/uploads/2025/12/Newsletter-Images_Horizontal-Collage-66.png",
     "source": "4roots-farm"
+  },
+  {
+    "id": "1f8705e25be5",
+    "title": "Bake Club",
+    "start": "2026-12-20T17:00:00.000Z",
+    "end": "2026-12-20T19:00:00.000Z",
+    "location": "The House on Lang",
+    "description": "Our sweetest day of the month! Bake Club is so much fun. Every attendee must bring something! No store bought baked good, please!",
+    "price": null,
+    "categories": [
+      "community",
+      "food-drink"
+    ],
+    "url": "https://www.houseonlang.com/event-details/bake-club-4",
+    "image": "https://static.wixstatic.com/media/0deec1_da317a1dde94463ba24524c77edae3c6~mv2.png",
+    "source": "house-on-lang"
+  },
+  {
+    "id": "08c4ea2794f5",
+    "title": "Mini Mirror Rug Tufting",
+    "start": "2026-12-21T18:00:00-05:00",
+    "end": null,
+    "location": "Rugged Perspective",
+    "description": "Part of Rugged Perspective's 12 Days of Workshops. Limited availability: online RSVP/ticket required, with a limited waitlist.",
+    "price": "Free with a new, unwrapped toy donation",
+    "categories": [
+      "workshop-class",
+      "arts-culture"
+    ],
+    "url": "https://www.instagram.com/craftcluborlando/",
+    "image": null,
+    "source": "craft-club-orlando"
+  },
+  {
+    "id": "ab050ec448c8",
+    "title": "Full Moon Yoga in Backyard",
+    "start": "2026-12-22T23:00:00.000Z",
+    "end": "2026-12-23T03:00:00.000Z",
+    "location": "Orlando",
+    "description": "We will Celebrate the full moon on December  22nd. Bring water, mat and towel. Arrive early and shop! Always a special for Yogis on Full Moon night! Any Purchase in the Shop, and Maddie will discount next month's Yoga!   $15pp For more info Follow @maddieplocklear",
+    "price": null,
+    "categories": [
+      "wellness"
+    ],
+    "url": "https://www.houseonlang.com/event-details/full-moon-yoga-in-backyard-1-32",
+    "image": "https://static.wixstatic.com/media/51f7d5_0f217935830b4f5cb8352d03f7ad66fd~mv2.jpg",
+    "source": "house-on-lang"
   },
   {
     "id": "547272be4273",

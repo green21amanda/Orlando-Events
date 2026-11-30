@@ -74,6 +74,11 @@ function formatShortDate(value) {
 
 function formatOngoingRange(ev) {
   const started = dayKey(parseEventDate(ev)) <= dayKey(new Date());
+  if (ev.schedule) {
+    return started
+      ? `${ev.schedule} through ${formatShortDate(ev.end)}`
+      : `${ev.schedule}, ${formatShortDate(ev.start)} \u2013 ${formatShortDate(ev.end)}`;
+  }
   return started
     ? `Now through ${formatShortDate(ev.end)}`
     : `${formatShortDate(ev.start)} \u2013 ${formatShortDate(ev.end)}`;

@@ -88,50 +88,5 @@
     "url": "https://instagram.com/lnperformanceclub",
     "image": null,
     "source": "those-guys-cafe"
-  },
-  {
-    "id": "3323b74ab91c",
-    "title": "Those Guys Cafe Pop-Up @thehouseonlang",
-    "start": "2026-11-13",
-    "end": null,
-    "location": "@thehouseonlang (see Instagram for exact address)",
-    "description": "Time not listed -- check Those Guys Cafe's Instagram for exact hours and any last-minute changes.",
-    "price": null,
-    "categories": [
-      "food-drink"
-    ],
-    "url": "https://instagram.com/thehouseonlang",
-    "image": null,
-    "source": "those-guys-cafe"
-  },
-  {
-    "id": "8c0ee46e2cdc",
-    "title": "Those Guys Cafe Pop-Up @milliesswedishcandy",
-    "start": "2026-11-14",
-    "end": null,
-    "location": "@milliesswedishcandy (see Instagram for exact address)",
-    "description": "Time not listed -- check Those Guys Cafe's Instagram for exact hours and any last-minute changes.",
-    "price": null,
-    "categories": [
-      "food-drink"
-    ],
-    "url": "https://instagram.com/milliesswedishcandy",
-    "image": null,
-    "source": "those-guys-cafe"
-  },
-  {
-    "id": "b5f29cb9c35a",
-    "title": "Those Guys Cafe Pop-Up @sunshinebookco",
-    "start": "2026-11-15",
-    "end": null,
-    "location": "@sunshinebookco (see Instagram for exact address)",
-    "description": "Time not listed -- check Those Guys Cafe's Instagram for exact hours and any last-minute changes.",
-    "price": null,
-    "categories": [
-      "food-drink"
-    ],
-    "url": "https://instagram.com/sunshinebookco",
-    "image": null,
-    "source": "those-guys-cafe"
   }
 ]

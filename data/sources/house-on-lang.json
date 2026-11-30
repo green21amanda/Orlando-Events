@@ -1,20 +1,5 @@
 [
   {
-    "id": "e6d84c1a2304",
-    "title": "Full Moon Yoga in Backyard",
-    "start": "2026-11-24T23:00:00.000Z",
-    "end": "2026-11-25T03:00:00.000Z",
-    "location": "Orlando",
-    "description": "We will Celebrate the full moon on October 22nd. Bring water, mat and towel. Arrive early and shop! Always a special for Yogis on Full Moon night! Any Purchase in the Shop, and Maddie will discount next month's Yoga!   $15pp For more info Follow @maddieplocklear",
-    "price": null,
-    "categories": [
-      "wellness"
-    ],
-    "url": "https://www.houseonlang.com/event-details/full-moon-yoga-in-backyard-1-31",
-    "image": "https://static.wixstatic.com/media/51f7d5_0f217935830b4f5cb8352d03f7ad66fd~mv2.jpg",
-    "source": "house-on-lang"
-  },
-  {
     "id": "0644db43dd44",
     "title": "Mahjong -Guided Play",
     "start": "2026-12-03T00:00:00.000Z",
@@ -93,6 +78,36 @@
     "source": "house-on-lang"
   },
   {
+    "id": "4441b3137e73",
+    "title": "Vintage Stamp Frames",
+    "start": "2026-12-10T23:00:00.000Z",
+    "end": "2026-12-11T01:00:00.000Z",
+    "location": "1308 Lang Ave",
+    "description": "Join us for a vintage stamp frame workshop.  Pick out your fave vintage stamps from a big collection & create your own work of art/frame. $35 pp all materials included\n\nPlease note- your spot in the class is not reserved until payment has been made.",
+    "price": null,
+    "categories": [
+      "workshop-class"
+    ],
+    "url": "https://www.houseonlang.com/event-details/vintage-stamp-frames-1-10",
+    "image": "https://static.wixstatic.com/media/51f7d5_2498a0d03f7e4bd1bc1e5b6a856a35c1~mv2.jpg",
+    "source": "house-on-lang"
+  },
+  {
+    "id": "27e2ef36e9a0",
+    "title": "Disney Holiday Cookbook Signing with Pam Brandon",
+    "start": "2026-12-12T15:00:00.000Z",
+    "end": "2026-12-13T17:00:00.000Z",
+    "location": "Orlando",
+    "description": "Join Pam on the Patio and pick up The latest Disney Parks Holiday Cookbook, a great gift for your favorite \"Foodie or DisneyFan\".  Pam will personalize just for you!",
+    "price": null,
+    "categories": [
+      "other"
+    ],
+    "url": "https://www.houseonlang.com/event-details/disney-holiday-cookbook-signing-with-pam-brandon",
+    "image": "https://static.wixstatic.com/media/51f7d5_59d3969fe991481e8b4376caf092df2d~mv2.jpg",
+    "source": "house-on-lang"
+  },
+  {
     "id": "8113bbcb3948",
     "title": "Italian Sandal Making Experience",
     "start": "2026-12-17T20:00:00.000Z",
@@ -120,6 +135,37 @@
     ],
     "url": "https://www.houseonlang.com/event-details/live-on-lang-the-greenjay-1",
     "image": "https://static.wixstatic.com/media/0deec1_671a03a64dbb4cfa918b15512379414d~mv2.png",
+    "source": "house-on-lang"
+  },
+  {
+    "id": "1f8705e25be5",
+    "title": "Bake Club",
+    "start": "2026-12-20T17:00:00.000Z",
+    "end": "2026-12-20T19:00:00.000Z",
+    "location": "The House on Lang",
+    "description": "Our sweetest day of the month! Bake Club is so much fun. Every attendee must bring something! No store bought baked good, please!",
+    "price": null,
+    "categories": [
+      "community",
+      "food-drink"
+    ],
+    "url": "https://www.houseonlang.com/event-details/bake-club-4",
+    "image": "https://static.wixstatic.com/media/0deec1_da317a1dde94463ba24524c77edae3c6~mv2.png",
+    "source": "house-on-lang"
+  },
+  {
+    "id": "ab050ec448c8",
+    "title": "Full Moon Yoga in Backyard",
+    "start": "2026-12-22T23:00:00.000Z",
+    "end": "2026-12-23T03:00:00.000Z",
+    "location": "Orlando",
+    "description": "We will Celebrate the full moon on December  22nd. Bring water, mat and towel. Arrive early and shop! Always a special for Yogis on Full Moon night! Any Purchase in the Shop, and Maddie will discount next month's Yoga!   $15pp For more info Follow @maddieplocklear",
+    "price": null,
+    "categories": [
+      "wellness"
+    ],
+    "url": "https://www.houseonlang.com/event-details/full-moon-yoga-in-backyard-1-32",
+    "image": "https://static.wixstatic.com/media/51f7d5_0f217935830b4f5cb8352d03f7ad66fd~mv2.jpg",
     "source": "house-on-lang"
   },
   {
