@@ -39,6 +39,7 @@ python3 -m http.server 8765 --directory site   # then open http://localhost:8765
 | 4Roots Farm | Public JSON API (The Events Calendar / Tribe Events plugin) | Most reliable source -- structured title, date, venue, price, categories. |
 | The House on Lang | Server-rendered JSON embedded in the page (`#wix-warmup-data`) | Reliable, but only returns the widget's first page of upcoming events (~2-3 weeks out), no pagination. |
 | Those Guys Cafe | Instagram post captions embedded in a `<noscript>` fallback on their homepage | Best-effort only: Squarespace truncates captions at ~250 characters, so later days in a multi-day post can get silently dropped. No event times, only a date + Instagram handle for location. |
+| The Good Pour Longwood | Public Shopify collection feed | Date read from the product title, time from the description. |
 | Orlando Weekly | *(not automated)* | Their `/events/` page is wired for a CitySpark widget that currently returns zero events and never fires its API call -- the feature appears to be dormant on their end, not just hard to scrape. Re-check periodically; see "Orlando Weekly" below if it comes back online. |
 | @stufftodoinorlando, @letsroam.orlando (Instagram) | Manual, via screenshots | See below. |
 

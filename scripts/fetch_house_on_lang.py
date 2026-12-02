@@ -9,8 +9,10 @@ several weeks out for a venue like this.
 import json
 import re
 import sys
+from zoneinfo import ZoneInfo
 
 import requests
+from dateutil import parser as dateparser
 
 from schema import make_event, write_source_json
 
@@ -71,6 +73,15 @@ def find_events_list(node):
     return None
 
 
+def venue_time(value, listed_zone):
+    """The venue is in Orlando, but some events are set up in another Wix time
+    zone. The clock time they typed is the real one, so read it as Eastern."""
+    if not value:
+        return None
+    wall = dateparser.parse(value).astimezone(ZoneInfo(listed_zone or "America/New_York"))
+    return wall.replace(tzinfo=ZoneInfo("America/New_York")).isoformat()
+
+
 def fetch_warmup_data():
     resp = requests.get(PAGE_URL, headers=HEADERS, timeout=20)
     resp.raise_for_status()
@@ -98,8 +109,8 @@ def main():
         out.append(
             make_event(
                 title=title,
-                start=scheduling.get("startDate"),
-                end=scheduling.get("endDate"),
+                start=venue_time(scheduling.get("startDate"), scheduling.get("timeZoneId")),
+                end=venue_time(scheduling.get("endDate"), scheduling.get("timeZoneId")),
                 source=SOURCE,
                 url=f"https://www.houseonlang.com/event-details/{ev['slug']}",
                 location=location.get("name") or location.get("address"),

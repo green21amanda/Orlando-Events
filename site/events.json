@@ -136,6 +136,22 @@
     "source": "craft-club-orlando"
   },
   {
+    "id": "12282cbabd22",
+    "title": "Mahjong -Guided Play",
+    "start": "2026-12-02T18:00:00-05:00",
+    "end": "2026-12-02T20:00:00-05:00",
+    "location": "1308 Lang Ave",
+    "description": "This game night is for people who already know  how to play Mahjong. Attend to level up and learn tips and strategic hands to play.  Game sets provided. Bring your Mahjong card. $25 pp.  Drink specials available.\nWatch for intro class for new players coming in January",
+    "price": null,
+    "categories": [
+      "community",
+      "workshop-class"
+    ],
+    "url": "https://www.houseonlang.com/event-details/mahjong-monday-guided-play-1",
+    "image": "https://static.wixstatic.com/media/51f7d5_53324bff14f1437b9317f618c5ee4db3~mv2.jpg",
+    "source": "house-on-lang"
+  },
+  {
     "id": "b773f3477251",
     "title": "After Hours: Sew Your Own Stocking",
     "start": "2026-12-03",
@@ -152,26 +168,10 @@
     "source": "uptown-stitch"
   },
   {
-    "id": "0644db43dd44",
-    "title": "Mahjong -Guided Play",
-    "start": "2026-12-03T00:00:00.000Z",
-    "end": "2026-12-03T02:00:00.000Z",
-    "location": "1308 Lang Ave",
-    "description": "This game night is for people who already know  how to play Mahjong. Attend to level up and learn tips and strategic hands to play.  Game sets provided. Bring your Mahjong card. $25 pp.  Drink specials available.\nWatch for intro class for new players coming in January",
-    "price": null,
-    "categories": [
-      "community",
-      "workshop-class"
-    ],
-    "url": "https://www.houseonlang.com/event-details/mahjong-monday-guided-play-1",
-    "image": "https://static.wixstatic.com/media/51f7d5_53324bff14f1437b9317f618c5ee4db3~mv2.jpg",
-    "source": "house-on-lang"
-  },
-  {
-    "id": "88c27446d80c",
+    "id": "51983ff1a9b1",
     "title": "Silk Scarf Custom Dying",
-    "start": "2026-12-03T23:00:00.000Z",
-    "end": "2026-12-04T00:30:00.000Z",
+    "start": "2026-12-03T18:00:00-05:00",
+    "end": "2026-12-03T19:30:00-05:00",
     "location": "Orlando",
     "description": "Back by popular demand, learn the delicate art of naturally dying and designing your own silk scarf.  Class includes all materials and instruction by Shalini, a well known silk artist. $$60pp. makes a great gift!",
     "price": null,
@@ -199,6 +199,21 @@
     "source": "orlando-holidays",
     "ongoing": true,
     "schedule": "Fri–Sun"
+  },
+  {
+    "id": "45432cb10985",
+    "title": "Those Guys Cafe Pop-Up @ The House on Lang",
+    "start": "2026-12-04T09:00:00-05:00",
+    "end": "2026-12-04T14:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "those-guys-cafe"
   },
   {
     "id": "c4790e287fdc",
@@ -233,6 +248,21 @@
     "source": "orlando-holidays"
   },
   {
+    "id": "ca7f6b61fd2b",
+    "title": "Those Guys Cafe Pop-Up @ The House on Lang",
+    "start": "2026-12-05T09:00:00-05:00",
+    "end": "2026-12-05T14:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "those-guys-cafe"
+  },
+  {
     "id": "5b0c2d597304",
     "title": "4Roots Farmers Market",
     "start": "2026-12-05T09:00:00-05:00",
@@ -246,6 +276,21 @@
     "url": "https://4rootsfarm.org/event/4roots-farmers-market-26/",
     "image": "https://4rootsfarm.org/wp-content/uploads/2025/12/Newsletter-Images_Horizontal-Collage-66.png",
     "source": "4roots-farm"
+  },
+  {
+    "id": "da7c53bd0ba1",
+    "title": "Passport to the Pour: A Wine Journey",
+    "start": "2026-12-05T18:30:00-05:00",
+    "end": "2026-12-05T20:30:00-05:00",
+    "location": "The Good Pour Longwood, 2648 W State Rd 434, Longwood",
+    "description": "Take your taste buds on a journey from Italy to California! Join us for an exclusive, curated wine tasting hosted by Wine Specialist Elliott, featuring standout selections from Ethica, Mirafiore, and Belle Glos. Discover expressive, Old-World Italian wines alongside some of California's most celebrated, velvety Pinot Noirs. Ticket Includes: Seven Guided Wine Tastings Hosted by Elliott Ethica & Belle Glos Wine Specialist $10 Shopping Credit",
+    "price": "$10",
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://goodpour.com/products/passport-to-the-pour-a-wine-journey-december-5",
+    "image": "https://cdn.shopify.com/s/files/1/0564/8885/3540/files/Page-002_93a611f6-d474-493f-9519-57a9688631f6.jpg?v=1795530923",
+    "source": "good-pour"
   },
   {
     "id": "a5575418b647",
@@ -278,10 +323,25 @@
     "source": "2-girls-and-a-market"
   },
   {
-    "id": "907cd29652b5",
+    "id": "e341608622ec",
+    "title": "Pop-Up: Sips with Jos & Cakehaus",
+    "start": "2026-12-06T11:00:00-05:00",
+    "end": "2026-12-06T15:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "03306a2c84b8",
     "title": "New Moon Monday Tarot for Beginners",
-    "start": "2026-12-07T23:00:00.000Z",
-    "end": "2026-12-08T01:00:00.000Z",
+    "start": "2026-12-07T18:00:00-05:00",
+    "end": "2026-12-07T20:00:00-05:00",
     "location": "The House on Lang",
     "description": "Tarot for Beginners is a guided course through the history, meanings, & patterns of tarot cards. Please bring a tarot deck if you have one! Whether you’re already learning or just curious, this class will give you the tools to begin your own path! $45pp. Class is space limited, advance pay required.",
     "price": null,
@@ -310,10 +370,10 @@
     "source": "4roots-farm"
   },
   {
-    "id": "6b6898f8451b",
+    "id": "07be0a0ba221",
     "title": "Sourdough Starter Workshop",
-    "start": "2026-12-08T23:00:00.000Z",
-    "end": "2026-12-09T01:00:00.000Z",
+    "start": "2026-12-08T18:00:00-05:00",
+    "end": "2026-12-08T20:00:00-05:00",
     "location": "The House on Lang",
     "description": "Create your own sourdough starter while learning the basics of sourdough baking in this beginner-friendly, hands-on workshop. You’ll build a sourdough starter from scratch, explore the basics of fermentation, and create your own sourdough loaf to bake at home. $40",
     "price": null,
@@ -358,10 +418,10 @@
     "source": "sketchbook-club"
   },
   {
-    "id": "0849f3dc5b19",
+    "id": "4105ff02bdef",
     "title": "Holiday Ornaments Pottery",
-    "start": "2026-12-09T23:00:00.000Z",
-    "end": "2026-12-10T01:00:00.000Z",
+    "start": "2026-12-09T18:00:00-05:00",
+    "end": "2026-12-09T20:00:00-05:00",
     "location": "1308 Lang Ave",
     "description": "Join Aramore Arts for Holiday ornament making $65pp",
     "price": null,
@@ -404,6 +464,36 @@
     "source": "4roots-farm"
   },
   {
+    "id": "4a2406e21768",
+    "title": "Taste of the Holidays",
+    "start": "2026-12-10T18:00:00-05:00",
+    "end": "2026-12-10T21:00:00-05:00",
+    "location": "The Good Pour Longwood, 2648 W State Rd 434, Longwood",
+    "description": "Join us at The Good Pour Longwood for Taste of the Holidays —an epic celebration packed with festive pours, live music, and a chance to win a dream trip to Mexico for two*! Sip your way through 20+ tastings across wine, spirits, cocktails, and craft beer while enjoying Longwood snowfall, s’mores roasting on The Good Porch, walking cannolis, a margarita salt bar, and holiday photo ops! Ticket Includes: 20+ Wine, Spirit & Cocktail Tastings Margarita Salt Bar S'mores Bar Live Music $10 Shopping Credit** Giveaway Trip & more!",
+    "price": "$20",
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://goodpour.com/products/taste-of-the-holidays-december-10",
+    "image": "https://cdn.shopify.com/s/files/1/0564/8885/3540/files/Page-002_a65837c5-f5bc-4fec-a0bb-0187156956d8.jpg?v=1794851946",
+    "source": "good-pour"
+  },
+  {
+    "id": "75d0ece8d12a",
+    "title": "Vintage Stamp Frames",
+    "start": "2026-12-10T18:00:00-05:00",
+    "end": "2026-12-10T20:00:00-05:00",
+    "location": "1308 Lang Ave",
+    "description": "Join us for a vintage stamp frame workshop.  Pick out your fave vintage stamps from a big collection & create your own work of art/frame. $35 pp all materials included\n\nPlease note- your spot in the class is not reserved until payment has been made.",
+    "price": null,
+    "categories": [
+      "workshop-class"
+    ],
+    "url": "https://www.houseonlang.com/event-details/vintage-stamp-frames-1-10",
+    "image": "https://static.wixstatic.com/media/51f7d5_2498a0d03f7e4bd1bc1e5b6a856a35c1~mv2.jpg",
+    "source": "house-on-lang"
+  },
+  {
     "id": "af7fa2ae9dd8",
     "title": "Cookie Sprinkle Embroidery",
     "start": "2026-12-10T18:30:00-05:00",
@@ -418,21 +508,6 @@
     "url": "https://www.instagram.com/craftcluborlando/",
     "image": null,
     "source": "craft-club-orlando"
-  },
-  {
-    "id": "4441b3137e73",
-    "title": "Vintage Stamp Frames",
-    "start": "2026-12-10T23:00:00.000Z",
-    "end": "2026-12-11T01:00:00.000Z",
-    "location": "1308 Lang Ave",
-    "description": "Join us for a vintage stamp frame workshop.  Pick out your fave vintage stamps from a big collection & create your own work of art/frame. $35 pp all materials included\n\nPlease note- your spot in the class is not reserved until payment has been made.",
-    "price": null,
-    "categories": [
-      "workshop-class"
-    ],
-    "url": "https://www.houseonlang.com/event-details/vintage-stamp-frames-1-10",
-    "image": "https://static.wixstatic.com/media/51f7d5_2498a0d03f7e4bd1bc1e5b6a856a35c1~mv2.jpg",
-    "source": "house-on-lang"
   },
   {
     "id": "5fb7805578e2",
@@ -466,6 +541,21 @@
     "source": "4roots-farm"
   },
   {
+    "id": "7a0fb15b6f72",
+    "title": "Pop-Up: Snobby Coffee & Matcha",
+    "start": "2026-12-12T10:00:00-05:00",
+    "end": "2026-12-12T15:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
     "id": "c3efab590e5a",
     "title": "Festive Foliage: A Holiday Wreath Arranging Class",
     "start": "2026-12-12T10:00:00-05:00",
@@ -480,6 +570,21 @@
     "url": "https://4rootsfarm.org/event/festive-foliage-a-holiday-wreath-arranging-class/",
     "image": "https://4rootsfarm.org/wp-content/uploads/2025/05/Wreath-Class-Temp-Image.jpg",
     "source": "4roots-farm"
+  },
+  {
+    "id": "eb7e31079e1d",
+    "title": "Disney Holiday Cookbook Signing with Pam Brandon",
+    "start": "2026-12-12T10:00:00-05:00",
+    "end": "2026-12-13T12:00:00-05:00",
+    "location": "Orlando",
+    "description": "Join Pam on the Patio and pick up The latest Disney Parks Holiday Cookbook, a great gift for your favorite \"Foodie or DisneyFan\".  Pam will personalize just for you!",
+    "price": null,
+    "categories": [
+      "other"
+    ],
+    "url": "https://www.houseonlang.com/event-details/disney-holiday-cookbook-signing-with-pam-brandon",
+    "image": "https://static.wixstatic.com/media/51f7d5_59d3969fe991481e8b4376caf092df2d~mv2.jpg",
+    "source": "house-on-lang"
   },
   {
     "id": "51e48cd3818f",
@@ -498,19 +603,65 @@
     "source": "uptown-stitch"
   },
   {
-    "id": "27e2ef36e9a0",
-    "title": "Disney Holiday Cookbook Signing with Pam Brandon",
-    "start": "2026-12-12T15:00:00.000Z",
-    "end": "2026-12-13T17:00:00.000Z",
-    "location": "Orlando",
-    "description": "Join Pam on the Patio and pick up The latest Disney Parks Holiday Cookbook, a great gift for your favorite \"Foodie or DisneyFan\".  Pam will personalize just for you!",
+    "id": "66cd5b896e16",
+    "title": "Pop-Up: Rollin' Bunz & Noma Matcha",
+    "start": "2026-12-13T10:00:00-05:00",
+    "end": "2026-12-13T14:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
     "price": null,
     "categories": [
-      "other"
+      "food-drink"
     ],
-    "url": "https://www.houseonlang.com/event-details/disney-holiday-cookbook-signing-with-pam-brandon",
-    "image": "https://static.wixstatic.com/media/51f7d5_59d3969fe991481e8b4376caf092df2d~mv2.jpg",
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "ec1529be87ce",
+    "title": "Mama & Mini Pilates",
+    "start": "2026-12-13T10:00:00-05:00",
+    "end": "2026-12-13T11:00:00-05:00",
+    "location": "The House on Lang",
+    "description": "Join us on December 13th at 10 AM at The House on Lang for a cozy, welcoming morning of mommy & me Pilates designed with mamas in mind. Whether you’re postpartum, pregnant, or simply looking for a fun way to move with your little one, you’re welcome here. $10",
+    "price": null,
+    "categories": [
+      "workshop-class"
+    ],
+    "url": "https://www.houseonlang.com/event-details/mama-mini-pilates-2",
+    "image": "https://static.wixstatic.com/media/0deec1_f928ee3042aa40db9047b3520a17acf8~mv2.jpg",
     "source": "house-on-lang"
+  },
+  {
+    "id": "28dc887dcdbe",
+    "title": "Sourdough Starter Workshop",
+    "start": "2026-12-14T18:00:00-05:00",
+    "end": "2026-12-14T20:00:00-05:00",
+    "location": "The House on Lang",
+    "description": "Create your own sourdough starter while learning the basics of sourdough baking in this beginner-friendly, hands-on workshop. You’ll build a sourdough starter from scratch, explore the basics of fermentation, and create your own sourdough loaf to bake at home. $40",
+    "price": null,
+    "categories": [
+      "food-drink",
+      "workshop-class"
+    ],
+    "url": "https://www.houseonlang.com/event-details/sourdough-starter-workshop-1-8",
+    "image": "https://static.wixstatic.com/media/0deec1_f2fd13fc2b3a43ab9c659842ebb7df32~mv2.jpg",
+    "source": "house-on-lang"
+  },
+  {
+    "id": "cd0434913d6b",
+    "title": "A Caymus Wine Experience",
+    "start": "2026-12-15T18:30:00-05:00",
+    "end": "2026-12-15T20:30:00-05:00",
+    "location": "The Good Pour Longwood, 2648 W State Rd 434, Longwood",
+    "description": "There’s more to Caymus than its legendary Cabernet! Join us on December 15 for a special tasting experience hosted by Caymus Wine Specialist Elliott. Featuring six standout wines from the iconic Wagner family portfolio, this guided flight takes you from crisp, refreshing whites to rich, expressive reds—showcasing the incredible range of one of California's most celebrated winemaking families. Ticket Includes: Six Wine Tastings Hosted by Elliott, Caymus Wine Specialist $10 Shopping Credit",
+    "price": "$10",
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://goodpour.com/products/a-caymus-wine-experience-december-15",
+    "image": "https://cdn.shopify.com/s/files/1/0564/8885/3540/files/Page-002_af4dcb2f-642b-455f-84bf-ce772adf372c.jpg?v=1795547807",
+    "source": "good-pour"
   },
   {
     "id": "f3ffaa4cbd61",
@@ -529,10 +680,25 @@
     "source": "craft-club-orlando"
   },
   {
-    "id": "8113bbcb3948",
+    "id": "4204840cc08c",
+    "title": "The Hess Collection: From Vine to Glass",
+    "start": "2026-12-16T18:30:00-05:00",
+    "end": "2026-12-16T20:30:00-05:00",
+    "location": "The Good Pour Longwood, 2648 W State Rd 434, Longwood",
+    "description": "Explore the bold craftsmanship of Napa Valley winemaking! Join us on December 16 for a guided wine tasting led by Hess Wine Expert Brent. You’ll sip your way through five exceptional expressions from The Hess Collection, exploring everything from crisp, refreshing Sauvignon Blanc to rich, beautifully structured Cabernet Sauvignons. Ticket Includes: Five Wine Tastings Led by Brent, Hess Wine Expert $10 Shopping Credit",
+    "price": "$10",
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://goodpour.com/products/the-hess-collection-from-vine-to-glass-december-16",
+    "image": "https://cdn.shopify.com/s/files/1/0564/8885/3540/files/Page-002_28c72b59-063d-4143-9562-b4a950a407cf.jpg?v=1795531632",
+    "source": "good-pour"
+  },
+  {
+    "id": "451f634323e2",
     "title": "Italian Sandal Making Experience",
-    "start": "2026-12-17T20:00:00.000Z",
-    "end": "2026-12-18T00:00:00.000Z",
+    "start": "2026-12-17T15:00:00-05:00",
+    "end": "2026-12-17T19:00:00-05:00",
     "location": "1308 Lang Ave",
     "description": "The LILI by Zuania Sandal-Making\nDiscover the art of handmade Italian leather sandals with LILI by Zuania! Enjoy a unique, hands-on experience where you choose your favorite style and Italian leather colors, learn the art of sandal making, and create your own bespoke pair. $250 pp",
     "price": null,
@@ -544,10 +710,41 @@
     "source": "house-on-lang"
   },
   {
-    "id": "b8ff374d0efe",
+    "id": "9457030a04ac",
+    "title": "Mini Print Holiday Collage",
+    "start": "2026-12-17T18:00:00-05:00",
+    "end": "2026-12-17T20:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "From The House on Lang's December events flyer.",
+    "price": null,
+    "categories": [
+      "workshop-class"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer",
+    "feed_fallback": true
+  },
+  {
+    "id": "f6e0cd4b54bd",
+    "title": "Pop-Up: Soul Beans",
+    "start": "2026-12-18T13:00:00-05:00",
+    "end": "2026-12-18T17:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "7f537312fb00",
     "title": "Live on Lang: Sofar Sounds Orlando",
-    "start": "2026-12-19T00:30:00.000Z",
-    "end": "2026-12-19T02:30:00.000Z",
+    "start": "2026-12-18T19:30:00-05:00",
+    "end": "2026-12-18T21:30:00-05:00",
     "location": "The House on Lang",
     "description": "Join us in the backyard for a night of intimate live music curated by Sofar Sounds Orlando.",
     "price": null,
@@ -574,10 +771,42 @@
     "source": "4roots-farm"
   },
   {
-    "id": "1f8705e25be5",
+    "id": "2b9f88fc72a9",
+    "title": "Last Minute Holiday Market",
+    "start": "2026-12-19T11:00:00-05:00",
+    "end": "2026-12-19T15:00:00-05:00",
+    "location": "The House on Lang & Gold Dust Home, 1308 & 1309 Lang Ave, Orlando",
+    "description": "Food, beverages, local art and gifts, five days before Christmas.",
+    "price": null,
+    "categories": [
+      "market",
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer",
+    "feed_fallback": true
+  },
+  {
+    "id": "34fcda795ec7",
+    "title": "Pop-Up: Peko Peko Coffee",
+    "start": "2026-12-20T10:00:00-05:00",
+    "end": "2026-12-20T14:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "78c4d49c93c9",
     "title": "Bake Club",
-    "start": "2026-12-20T17:00:00.000Z",
-    "end": "2026-12-20T19:00:00.000Z",
+    "start": "2026-12-20T12:00:00-05:00",
+    "end": "2026-12-20T14:00:00-05:00",
     "location": "The House on Lang",
     "description": "Our sweetest day of the month! Bake Club is so much fun. Every attendee must bring something! No store bought baked good, please!",
     "price": null,
@@ -606,10 +835,25 @@
     "source": "craft-club-orlando"
   },
   {
-    "id": "ab050ec448c8",
+    "id": "5e42f7b74e4a",
+    "title": "Bedazzle your Nutcracker",
+    "start": "2026-12-21T18:00:00-05:00",
+    "end": "2026-12-21T20:00:00-05:00",
+    "location": "Orlando",
+    "description": "Get ready for a little holiday glam! Join us for a fun, hands-on Christmas craft experience where you'll transform an ordinary wooden nutcracker into a beautiful, one-of-a-kind masterpiece. $40. \nPayment required at time of RSVP",
+    "price": null,
+    "categories": [
+      "workshop-class"
+    ],
+    "url": "https://www.houseonlang.com/event-details/bedazzle-your-nutcracker",
+    "image": "https://static.wixstatic.com/media/51f7d5_9819c00fd4db4e2b87cf97fa16097031~mv2.jpg",
+    "source": "house-on-lang"
+  },
+  {
+    "id": "d0eaf186fbf0",
     "title": "Full Moon Yoga in Backyard",
-    "start": "2026-12-22T23:00:00.000Z",
-    "end": "2026-12-23T03:00:00.000Z",
+    "start": "2026-12-22T18:00:00-05:00",
+    "end": "2026-12-22T22:00:00-05:00",
     "location": "Orlando",
     "description": "We will Celebrate the full moon on December  22nd. Bring water, mat and towel. Arrive early and shop! Always a special for Yogis on Full Moon night! Any Purchase in the Shop, and Maddie will discount next month's Yoga!   $15pp For more info Follow @maddieplocklear",
     "price": null,
@@ -619,6 +863,37 @@
     "url": "https://www.houseonlang.com/event-details/full-moon-yoga-in-backyard-1-32",
     "image": "https://static.wixstatic.com/media/51f7d5_0f217935830b4f5cb8352d03f7ad66fd~mv2.jpg",
     "source": "house-on-lang"
+  },
+  {
+    "id": "6af073f7643a",
+    "title": "Pressed Florals",
+    "start": "2026-12-23T18:00:00-05:00",
+    "end": "2026-12-23T20:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "From The House on Lang's December events flyer.",
+    "price": null,
+    "categories": [
+      "workshop-class"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer",
+    "feed_fallback": true
+  },
+  {
+    "id": "c92abdbd8b7e",
+    "title": "Merry Martini Madness",
+    "start": "2026-12-23T18:00:00-05:00",
+    "end": "2026-12-23T20:00:00-05:00",
+    "location": "The Good Pour Longwood, 2648 W State Rd 434, Longwood",
+    "description": "Three martinis, one merry good time! Get into the holiday spirit with us on December 23 for a festive, fun tasting experience featuring three delicious Ketel One ready-to-serve martinis. Whether you're a fan of rich espresso, bright citrus, or a timeless classic, this is the ultimate pre-holiday toast. Ticket Includes: Welcome Espresso Martini Cocktail Three Martini Tastings Light Bites",
+    "price": "$5",
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://goodpour.com/products/merry-martini-madness-december-23",
+    "image": "https://cdn.shopify.com/s/files/1/0564/8885/3540/files/Page-002_b75c0a36-e12b-4aee-8115-286f479fbc10.jpg?v=1795532771",
+    "source": "good-pour"
   },
   {
     "id": "547272be4273",
@@ -634,6 +909,68 @@
     "url": "https://4rootsfarm.org/event/4roots-farmers-market-28/",
     "image": "https://4rootsfarm.org/wp-content/uploads/2025/12/Newsletter-Images_Horizontal-Collage-66.png",
     "source": "4roots-farm"
+  },
+  {
+    "id": "4b87c15ffb44",
+    "title": "Pop-Up: Drip Caphe, Noma Matcha & Thanh Thanh Bakery",
+    "start": "2026-12-26T10:00:00-05:00",
+    "end": "2026-12-26T15:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "915be854fa34",
+    "title": "Pop-Up: Cafe Calle & Rollin' Bunz",
+    "start": "2026-12-27T10:00:00-05:00",
+    "end": "2026-12-27T14:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "2f5df719c707",
+    "title": "Paper Lantern Decoupage",
+    "start": "2026-12-28T18:00:00-05:00",
+    "end": "2026-12-28T20:00:00-05:00",
+    "location": "1308 Lang Ave",
+    "description": "Decoupage your own hanging paper lantern! Using an assortment of patterned fabrics, paper, and other items, you’ll get to design and decorate a 17 3/4 rice paper lantern. All supplies are Included + a rechargeable light to hang inside. Perfect for the New Year.",
+    "price": null,
+    "categories": [
+      "other"
+    ],
+    "url": "https://www.houseonlang.com/event-details/paper-lantern-decoupage",
+    "image": "https://static.wixstatic.com/media/51f7d5_a445b25bad7748f489b335d92f7afe52~mv2.jpg",
+    "source": "house-on-lang"
+  },
+  {
+    "id": "e500596e76d2",
+    "title": "My First Focaccia",
+    "start": "2026-12-30T18:00:00-05:00",
+    "end": "2026-12-30T20:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "From The House on Lang's December events flyer.",
+    "price": null,
+    "categories": [
+      "workshop-class",
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer",
+    "feed_fallback": true
   },
   {
     "id": "36fbe3eefb44",
@@ -652,10 +989,10 @@
     "source": "4roots-farm"
   },
   {
-    "id": "ac23c9e83735",
+    "id": "b593920de89f",
     "title": "Introduction to Mahjong",
-    "start": "2027-01-13T17:30:00.000Z",
-    "end": "2027-01-13T21:30:00.000Z",
+    "start": "2027-01-13T12:30:00-05:00",
+    "end": "2027-01-13T16:30:00-05:00",
     "location": "1308 Lang Ave",
     "description": "Join Toby  & Cindy for an intro to Mahjong.  This workshop is a two class commitment to gain the knowledge to play in your own group.  All materials provided including the 2026 Mahjong Card.  $100 pp for two classes. 1/13 & 1/20 Class is limited to 12 people.",
     "price": null,

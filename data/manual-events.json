@@ -1051,5 +1051,206 @@
     "url": "https://www.instagram.com/craftcluborlando/",
     "image": null,
     "source": "craft-club-orlando"
+  },
+  {
+    "id": "9457030a04ac",
+    "title": "Mini Print Holiday Collage",
+    "start": "2026-12-17T18:00:00-05:00",
+    "end": "2026-12-17T20:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "From The House on Lang's December events flyer.",
+    "price": null,
+    "categories": [
+      "workshop-class"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer",
+    "feed_fallback": true
+  },
+  {
+    "id": "2b9f88fc72a9",
+    "title": "Last Minute Holiday Market",
+    "start": "2026-12-19T11:00:00-05:00",
+    "end": "2026-12-19T15:00:00-05:00",
+    "location": "The House on Lang & Gold Dust Home, 1308 & 1309 Lang Ave, Orlando",
+    "description": "Food, beverages, local art and gifts, five days before Christmas.",
+    "price": null,
+    "categories": [
+      "market",
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer",
+    "feed_fallback": true
+  },
+  {
+    "id": "6af073f7643a",
+    "title": "Pressed Florals",
+    "start": "2026-12-23T18:00:00-05:00",
+    "end": "2026-12-23T20:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "From The House on Lang's December events flyer.",
+    "price": null,
+    "categories": [
+      "workshop-class"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer",
+    "feed_fallback": true
+  },
+  {
+    "id": "e500596e76d2",
+    "title": "My First Focaccia",
+    "start": "2026-12-30T18:00:00-05:00",
+    "end": "2026-12-30T20:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "From The House on Lang's December events flyer.",
+    "price": null,
+    "categories": [
+      "workshop-class",
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer",
+    "feed_fallback": true
+  },
+  {
+    "id": "e341608622ec",
+    "title": "Pop-Up: Sips with Jos & Cakehaus",
+    "start": "2026-12-06T11:00:00-05:00",
+    "end": "2026-12-06T15:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "7a0fb15b6f72",
+    "title": "Pop-Up: Snobby Coffee & Matcha",
+    "start": "2026-12-12T10:00:00-05:00",
+    "end": "2026-12-12T15:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "66cd5b896e16",
+    "title": "Pop-Up: Rollin' Bunz & Noma Matcha",
+    "start": "2026-12-13T10:00:00-05:00",
+    "end": "2026-12-13T14:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "f6e0cd4b54bd",
+    "title": "Pop-Up: Soul Beans",
+    "start": "2026-12-18T13:00:00-05:00",
+    "end": "2026-12-18T17:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "34fcda795ec7",
+    "title": "Pop-Up: Peko Peko Coffee",
+    "start": "2026-12-20T10:00:00-05:00",
+    "end": "2026-12-20T14:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "4b87c15ffb44",
+    "title": "Pop-Up: Drip Caphe, Noma Matcha & Thanh Thanh Bakery",
+    "start": "2026-12-26T10:00:00-05:00",
+    "end": "2026-12-26T15:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "915be854fa34",
+    "title": "Pop-Up: Cafe Calle & Rollin' Bunz",
+    "start": "2026-12-27T10:00:00-05:00",
+    "end": "2026-12-27T14:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "house-on-lang-flyer"
+  },
+  {
+    "id": "45432cb10985",
+    "title": "Those Guys Cafe Pop-Up @ The House on Lang",
+    "start": "2026-12-04T09:00:00-05:00",
+    "end": "2026-12-04T14:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "those-guys-cafe"
+  },
+  {
+    "id": "ca7f6b61fd2b",
+    "title": "Those Guys Cafe Pop-Up @ The House on Lang",
+    "start": "2026-12-05T09:00:00-05:00",
+    "end": "2026-12-05T14:00:00-05:00",
+    "location": "The House on Lang, 1308 Lang Ave, Orlando",
+    "description": "Pop-up at The House on Lang, from their December pop-ups flyer.",
+    "price": null,
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://www.instagram.com/thehouseonlang/",
+    "image": null,
+    "source": "those-guys-cafe"
   }
 ]

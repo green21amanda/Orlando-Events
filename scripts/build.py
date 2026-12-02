@@ -17,6 +17,7 @@ FETCHERS = [
     "fetch_4roots_farm.py",
     "fetch_house_on_lang.py",
     "fetch_those_guys_cafe.py",
+    "fetch_goodpour.py",
 ]
 
 

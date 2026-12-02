@@ -1,0 +1,77 @@
+[
+  {
+    "id": "4a2406e21768",
+    "title": "Taste of the Holidays",
+    "start": "2026-12-10T18:00:00-05:00",
+    "end": "2026-12-10T21:00:00-05:00",
+    "location": "The Good Pour Longwood, 2648 W State Rd 434, Longwood",
+    "description": "Join us at The Good Pour Longwood for Taste of the Holidays —an epic celebration packed with festive pours, live music, and a chance to win a dream trip to Mexico for two*! Sip your way through 20+ tastings across wine, spirits, cocktails, and craft beer while enjoying Longwood snowfall, s’mores roasting on The Good Porch, walking cannolis, a margarita salt bar, and holiday photo ops! Ticket Includes: 20+ Wine, Spirit & Cocktail Tastings Margarita Salt Bar S'mores Bar Live Music $10 Shopping Credit** Giveaway Trip & more!",
+    "price": "$20",
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://goodpour.com/products/taste-of-the-holidays-december-10",
+    "image": "https://cdn.shopify.com/s/files/1/0564/8885/3540/files/Page-002_a65837c5-f5bc-4fec-a0bb-0187156956d8.jpg?v=1794851946",
+    "source": "good-pour"
+  },
+  {
+    "id": "da7c53bd0ba1",
+    "title": "Passport to the Pour: A Wine Journey",
+    "start": "2026-12-05T18:30:00-05:00",
+    "end": "2026-12-05T20:30:00-05:00",
+    "location": "The Good Pour Longwood, 2648 W State Rd 434, Longwood",
+    "description": "Take your taste buds on a journey from Italy to California! Join us for an exclusive, curated wine tasting hosted by Wine Specialist Elliott, featuring standout selections from Ethica, Mirafiore, and Belle Glos. Discover expressive, Old-World Italian wines alongside some of California's most celebrated, velvety Pinot Noirs. Ticket Includes: Seven Guided Wine Tastings Hosted by Elliott Ethica & Belle Glos Wine Specialist $10 Shopping Credit",
+    "price": "$10",
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://goodpour.com/products/passport-to-the-pour-a-wine-journey-december-5",
+    "image": "https://cdn.shopify.com/s/files/1/0564/8885/3540/files/Page-002_93a611f6-d474-493f-9519-57a9688631f6.jpg?v=1795530923",
+    "source": "good-pour"
+  },
+  {
+    "id": "4204840cc08c",
+    "title": "The Hess Collection: From Vine to Glass",
+    "start": "2026-12-16T18:30:00-05:00",
+    "end": "2026-12-16T20:30:00-05:00",
+    "location": "The Good Pour Longwood, 2648 W State Rd 434, Longwood",
+    "description": "Explore the bold craftsmanship of Napa Valley winemaking! Join us on December 16 for a guided wine tasting led by Hess Wine Expert Brent. You’ll sip your way through five exceptional expressions from The Hess Collection, exploring everything from crisp, refreshing Sauvignon Blanc to rich, beautifully structured Cabernet Sauvignons. Ticket Includes: Five Wine Tastings Led by Brent, Hess Wine Expert $10 Shopping Credit",
+    "price": "$10",
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://goodpour.com/products/the-hess-collection-from-vine-to-glass-december-16",
+    "image": "https://cdn.shopify.com/s/files/1/0564/8885/3540/files/Page-002_28c72b59-063d-4143-9562-b4a950a407cf.jpg?v=1795531632",
+    "source": "good-pour"
+  },
+  {
+    "id": "cd0434913d6b",
+    "title": "A Caymus Wine Experience",
+    "start": "2026-12-15T18:30:00-05:00",
+    "end": "2026-12-15T20:30:00-05:00",
+    "location": "The Good Pour Longwood, 2648 W State Rd 434, Longwood",
+    "description": "There’s more to Caymus than its legendary Cabernet! Join us on December 15 for a special tasting experience hosted by Caymus Wine Specialist Elliott. Featuring six standout wines from the iconic Wagner family portfolio, this guided flight takes you from crisp, refreshing whites to rich, expressive reds—showcasing the incredible range of one of California's most celebrated winemaking families. Ticket Includes: Six Wine Tastings Hosted by Elliott, Caymus Wine Specialist $10 Shopping Credit",
+    "price": "$10",
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://goodpour.com/products/a-caymus-wine-experience-december-15",
+    "image": "https://cdn.shopify.com/s/files/1/0564/8885/3540/files/Page-002_af4dcb2f-642b-455f-84bf-ce772adf372c.jpg?v=1795547807",
+    "source": "good-pour"
+  },
+  {
+    "id": "c92abdbd8b7e",
+    "title": "Merry Martini Madness",
+    "start": "2026-12-23T18:00:00-05:00",
+    "end": "2026-12-23T20:00:00-05:00",
+    "location": "The Good Pour Longwood, 2648 W State Rd 434, Longwood",
+    "description": "Three martinis, one merry good time! Get into the holiday spirit with us on December 23 for a festive, fun tasting experience featuring three delicious Ketel One ready-to-serve martinis. Whether you're a fan of rich espresso, bright citrus, or a timeless classic, this is the ultimate pre-holiday toast. Ticket Includes: Welcome Espresso Martini Cocktail Three Martini Tastings Light Bites",
+    "price": "$5",
+    "categories": [
+      "food-drink"
+    ],
+    "url": "https://goodpour.com/products/merry-martini-madness-december-23",
+    "image": "https://cdn.shopify.com/s/files/1/0564/8885/3540/files/Page-002_b75c0a36-e12b-4aee-8115-286f479fbc10.jpg?v=1795532771",
+    "source": "good-pour"
+  }
+]

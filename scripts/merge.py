@@ -1,6 +1,7 @@
 """Combine every source's events into the single data/events.json the
 frontend reads. Run this after all fetch_*.py scripts (see build.py)."""
 import json
+import re
 import sys
 from datetime import date, datetime, timedelta
 
@@ -55,6 +56,26 @@ def event_date_key(event):
     return (event["source"], parse_start(event).date())
 
 
+GENERIC_WORDS = {"workshop", "holiday", "class", "making"}
+
+
+def title_words(event):
+    return {w for w in re.findall(r"[a-z]{5,}", event["title"].lower())} - GENERIC_WORDS
+
+
+def listed_by_venue(event, auto):
+    """True when a flyer-only entry has since shown up on the venue's own feed."""
+    if not event.get("feed_fallback"):
+        return False
+    day = parse_start(event).date()
+    return any(
+        other["source"] == "house-on-lang"
+        and parse_start(other).date() == day
+        and title_words(other) & title_words(event)
+        for other in auto
+    )
+
+
 def main():
     today = date.today()
     manual, auto = load_all_events()
@@ -63,6 +84,7 @@ def main():
     # one for the same source and day, e.g. the same pop-up seen both ways.
     manual_keys = {event_date_key(ev) for ev in manual}
     auto = [ev for ev in auto if event_date_key(ev) not in manual_keys]
+    manual = [ev for ev in manual if not listed_by_venue(ev, auto)]
     all_events = manual + auto
 
     seen_ids = set()
